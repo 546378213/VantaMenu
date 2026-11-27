@@ -1,5 +1,7 @@
 # VantaMenu
 
+![VantaMenu Screenshot](images/screenshot.png)
+
 VantaMenu is a free & open source menu for geometry dash developed by FaQMaybe & kaizmm, enjoy the menu
 
 this menu have:
