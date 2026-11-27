@@ -13,3 +13,7 @@ this menu have:
 - Custom TPS
 - SpeedHack
 - And more...
+
+# Any crash/bug?
+
+Please report in [discord](https://discord.gg/qauXD6kYP) your bug or crash for help the menu and you get a special role (;
